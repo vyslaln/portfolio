@@ -23,9 +23,9 @@ dist-ssr
 *.sln
 *.sw?
 
-# Environment variables
+# Gizli ayarlar | Environment variables
 .env
 .env.*
 
-# OS files
+# İşletim sistemi dosyaları | OS files
 Thumbs.db
