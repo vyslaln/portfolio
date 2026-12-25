@@ -10,6 +10,10 @@
     "preview": "vite preview"
   },
   "dependencies": {
+    "@fontsource/anton": "^6.0.0",
+    "@fontsource/caveat-brush": "^6.0.0",
+    "@fontsource/inter": "^6.0.0",
+    "@fontsource/space-grotesk": "^6.0.0",
     "@tailwindcss/vite": "^4.3.5",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",

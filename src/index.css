@@ -1,7 +1,7 @@
 /* Tailwind'i projeye ekler | Imports Tailwind into the project */
 @import "tailwindcss";
 
-/* Tasarım renkleri | Design colors */
+/* Tasarım değerleri | Design tokens */
 @theme{
   /* Zeminler | Surfaces */
   --color-wall: #2a2a2D;
@@ -29,4 +29,10 @@
   /* Çizgiler | Lines */
   --color-line: #3d3d42;
   --color-divider: #333338;
+
+  /* Yazı tipleri | Fonts */
+  --font-heading: "Anton", sans-serif;
+  --font-sans: "Inter", sans-serif;
+  --font-logo: "Space Grotesk", sans-serif;
+  --font-hand: "Caveat Brush", cursive;
 }
