@@ -1,11 +1,18 @@
+// Sayfa geçişleri | Page routing
+import { Routes, Route } from 'react-router';
+
+// Sayfalar | Pages
+import Home from './pages/Home.jsx';
+import About from './pages/About.jsx';
+
 // Ana component, site buradan başlar | Root component, the site starts here
 function App(){
   return(
     <div className="bg-wall min-h-screen">
-      <h1 className="text-5xl font-heading text-accent">Tailwind ve React beraber çalışıyor!</h1>
-      <p className="text-2xl text-light">ığüşöç İĞÜŞÖÇ</p>
-      <p className="text-2xl text-light font-logo font-bold">ığüşöç İĞÜŞÖÇ</p>
-      <p className="text-2xl text-light font-hand">ığüşöç İĞÜŞÖÇ</p>
+      <Routes>
+        <Route path='/' element={<Home />} />
+        <Route path='/hakkimda' element={<About />} />
+      </Routes>
     </div>
     
   )
