@@ -1,6 +1,10 @@
+// Ana component, site buradan başlar | Root component, the site starts here
 function App(){
   return(
-    <h1 className="text-5xl font-semibold text-blue-500">Tailwind ve React beraber çalışıyor!</h1>
+    <div className="bg-wall min-h-screen">
+      <h1 className="text-5xl font-semibold text-accent">Tailwind ve React beraber çalışıyor!</h1>
+    </div>
+    
   )
 }
 

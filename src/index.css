@@ -1,1 +1,32 @@
+/* Tailwind'i projeye ekler | Imports Tailwind into the project */
 @import "tailwindcss";
+
+/* Tasarım renkleri | Design colors */
+@theme{
+  /* Zeminler | Surfaces */
+  --color-wall: #2a2a2D;
+  --color-ink: #141414;
+  --color-paper: #f1ead8;
+  --color-label: #3a3a3f;
+  --color-tape: #ebe4c8;
+  --color-field: #fffaf0;
+
+  /* Vurgular | Accents */
+  --color-accent: #ffd23f;
+  --color-accent-hover: #ffe58a;
+  --color-cobalt: #2b3cff;
+  --color-navy: #10104a;
+
+  /* Yazılar | Text */
+  --color-light: #f5f2e8;
+  --color-muted: #cfcab9;
+  --color-note: #c9c4b4;
+  --color-subtle: #a9a495;
+  --color-paper-text: #2a2826;
+  --color-paper-muted: #5c584d;
+  --color-navy-text: #b8c2ff;
+
+  /* Çizgiler | Lines */
+  --color-line: #3d3d42;
+  --color-divider: #333338;
+}
